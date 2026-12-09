@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/README.md",
-    "sha256": "05380577f4f67760b9539af755a59a37a5fe7010eb957083c318e7c07f05a2b4",
-    "bytes": 1123,
-    "line_count": 16,
+    "sha256": "e6b8b56842457f2572f99c3634bba350a68dd21373d632acec5fc8614ca0421a",
+    "bytes": 1423,
+    "line_count": 24,
     "encoding": "utf-8",
     "language": "en"
   },
@@ -76,25 +76,29 @@
       "raw": "\n"
     },
     {
-      "id": "b000008",
-      "start_line": 8,
-      "end_line": 15,
-      "raw": "- Document: [`AGENT.md`](../AGENT.md); Agent JSON: [JSON](Entrypoints/AGENT.agent.json)\n- Document: [`README.md`](../README.md); Agent JSON: [JSON](Entrypoints/README.agent.json)\n- Document: [`docs/DynamicLinking.md`](DynamicLinking.md); Agent JSON: [JSON](DynamicLinking.agent.json)\n- Document: [`docs/WindowsBuildAndRun.md`](WindowsBuildAndRun.md); Agent JSON: [JSON](WindowsBuildAndRun.agent.json)\n- Document: [`docs/documentation-structure.md`](documentation-structure.md); Agent JSON: [JSON](documentation-structure.agent.json)\n- Document: [`docs/independent-contract.md`](independent-contract.md); Agent JSON: [JSON](independent-contract.agent.json)\n- Document: [`docs/validation.md`](validation.md); Agent JSON: [JSON](validation.agent.json)\n- Document: [`tests/fixtures/README.md`](../tests/fixtures/README.md); Agent JSON: [JSON](Mirrors/Tests/Fixtures/README.agent.json)\n",
       "kind": "list",
+      "start_line": 8,
+      "end_line": 16,
+      "raw": "- Document: [`AGENT.md`](../AGENT.md); Agent JSON: [JSON](entrypoints/AGENT.agent.json)\n- Document: [`README.md`](../README.md); Agent JSON: [JSON](entrypoints/README.agent.json)\n- Document: [`docs/DynamicLinking.md`](DynamicLinking.md); Agent JSON: [JSON](DynamicLinking.agent.json)\n- Document: [`docs/License.md`](License.md); Agent JSON: [JSON](License.agent.json)\n- Document: [`docs/WindowsBuildAndRun.md`](WindowsBuildAndRun.md); Agent JSON: [JSON](WindowsBuildAndRun.agent.json)\n- Document: [`docs/documentation-structure.md`](documentation-structure.md); Agent JSON: [JSON](documentation-structure.agent.json)\n- Document: [`docs/independent-contract.md`](independent-contract.md); Agent JSON: [JSON](independent-contract.agent.json)\n- Document: [`docs/validation.md`](validation.md); Agent JSON: [JSON](validation.agent.json)\n- Document: [`tests/fixtures/README.md`](../tests/fixtures/README.md); Agent JSON: [JSON](mirrors/tests/fixtures/README.agent.json)\n",
       "items": [
         {
           "marker": "-",
-          "text": "Document: [`AGENT.md`](../AGENT.md); Agent JSON: [JSON](Entrypoints/AGENT.agent.json)",
+          "text": "Document: [`AGENT.md`](../AGENT.md); Agent JSON: [JSON](entrypoints/AGENT.agent.json)",
           "checked": null
         },
         {
           "marker": "-",
-          "text": "Document: [`README.md`](../README.md); Agent JSON: [JSON](Entrypoints/README.agent.json)",
+          "text": "Document: [`README.md`](../README.md); Agent JSON: [JSON](entrypoints/README.agent.json)",
           "checked": null
         },
         {
           "marker": "-",
           "text": "Document: [`docs/DynamicLinking.md`](DynamicLinking.md); Agent JSON: [JSON](DynamicLinking.agent.json)",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Document: [`docs/License.md`](License.md); Agent JSON: [JSON](License.agent.json)",
           "checked": null
         },
         {
@@ -119,17 +123,76 @@
         },
         {
           "marker": "-",
-          "text": "Document: [`tests/fixtures/README.md`](../tests/fixtures/README.md); Agent JSON: [JSON](Mirrors/Tests/Fixtures/README.agent.json)",
+          "text": "Document: [`tests/fixtures/README.md`](../tests/fixtures/README.md); Agent JSON: [JSON](mirrors/tests/fixtures/README.agent.json)",
           "checked": null
         }
-      ]
+      ],
+      "id": "b000008"
     },
     {
       "id": "b000009",
       "kind": "html",
-      "start_line": 16,
-      "end_line": 16,
+      "start_line": 17,
+      "end_line": 17,
       "raw": "<!-- workspace-docs:document-map:end -->\n"
+    },
+    {
+      "id": "b000010",
+      "kind": "blank",
+      "start_line": 18,
+      "end_line": 18,
+      "raw": "\n"
+    },
+    {
+      "kind": "thematic_break",
+      "start_line": 19,
+      "end_line": 19,
+      "raw": "---\n",
+      "id": "b000011"
+    },
+    {
+      "kind": "paragraph",
+      "start_line": 20,
+      "end_line": 20,
+      "raw": "수정: Codex (GPT-6) · 2026-12-09 23:24 KST · 라이선스 범위와 문서 연결 정리\n",
+      "id": "b000012"
+    },
+    {
+      "id": "b000013",
+      "kind": "blank",
+      "start_line": 21,
+      "end_line": 21,
+      "raw": "\n"
+    },
+    {
+      "kind": "heading",
+      "start_line": 22,
+      "end_line": 22,
+      "raw": "## 작성·변경 기록\n",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "id": "b000014"
+    },
+    {
+      "id": "b000015",
+      "kind": "blank",
+      "start_line": 23,
+      "end_line": 23,
+      "raw": "\n"
+    },
+    {
+      "kind": "list",
+      "start_line": 24,
+      "end_line": 24,
+      "raw": "- 변경: Codex | 2026-12-09T23:24:00+09:00 | 라이선스 범위와 문서 연결 정리.\n",
+      "items": [
+        {
+          "marker": "-",
+          "text": "변경: Codex | 2026-12-09T23:24:00+09:00 | 라이선스 범위와 문서 연결 정리.",
+          "checked": null
+        }
+      ],
+      "id": "b000016"
     }
   ],
   "outline": [
@@ -148,6 +211,14 @@
       "title": "Human and agent document map",
       "anchor": "human-and-agent-document-map",
       "start_line": 4
+    },
+    {
+      "block_id": "b000014",
+      "parent_id": "b000001",
+      "level": 2,
+      "title": "작성·변경 기록",
+      "anchor": "작성변경-기록",
+      "start_line": 22
     }
   ],
   "indexes": {
@@ -164,7 +235,7 @@
       {
         "block_id": "b000008",
         "label": "JSON",
-        "target": "Entrypoints/AGENT.agent.json",
+        "target": "entrypoints/AGENT.agent.json",
         "kind": "relative",
         "line": 8
       },
@@ -178,7 +249,7 @@
       {
         "block_id": "b000008",
         "label": "JSON",
-        "target": "Entrypoints/README.agent.json",
+        "target": "entrypoints/README.agent.json",
         "kind": "relative",
         "line": 9
       },
@@ -198,79 +269,93 @@
       },
       {
         "block_id": "b000008",
+        "label": "`docs/License.md`",
+        "target": "License.md",
+        "kind": "relative",
+        "line": 11
+      },
+      {
+        "block_id": "b000008",
+        "label": "JSON",
+        "target": "License.agent.json",
+        "kind": "relative",
+        "line": 11
+      },
+      {
+        "block_id": "b000008",
         "label": "`docs/WindowsBuildAndRun.md`",
         "target": "WindowsBuildAndRun.md",
         "kind": "relative",
-        "line": 11
+        "line": 12
       },
       {
         "block_id": "b000008",
         "label": "JSON",
         "target": "WindowsBuildAndRun.agent.json",
         "kind": "relative",
-        "line": 11
+        "line": 12
       },
       {
         "block_id": "b000008",
         "label": "`docs/documentation-structure.md`",
         "target": "documentation-structure.md",
         "kind": "relative",
-        "line": 12
+        "line": 13
       },
       {
         "block_id": "b000008",
         "label": "JSON",
         "target": "documentation-structure.agent.json",
         "kind": "relative",
-        "line": 12
+        "line": 13
       },
       {
         "block_id": "b000008",
         "label": "`docs/independent-contract.md`",
         "target": "independent-contract.md",
         "kind": "relative",
-        "line": 13
+        "line": 14
       },
       {
         "block_id": "b000008",
         "label": "JSON",
         "target": "independent-contract.agent.json",
         "kind": "relative",
-        "line": 13
+        "line": 14
       },
       {
         "block_id": "b000008",
         "label": "`docs/validation.md`",
         "target": "validation.md",
         "kind": "relative",
-        "line": 14
+        "line": 15
       },
       {
         "block_id": "b000008",
         "label": "JSON",
         "target": "validation.agent.json",
         "kind": "relative",
-        "line": 14
+        "line": 15
       },
       {
         "block_id": "b000008",
         "label": "`tests/fixtures/README.md`",
         "target": "../tests/fixtures/README.md",
         "kind": "relative",
-        "line": 15
+        "line": 16
       },
       {
         "block_id": "b000008",
         "label": "JSON",
-        "target": "Mirrors/Tests/Fixtures/README.agent.json",
+        "target": "mirrors/tests/fixtures/README.agent.json",
         "kind": "relative",
-        "line": 15
+        "line": 16
       }
     ],
     "tables": []
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true

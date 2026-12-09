@@ -138,9 +138,14 @@ code is copied. Public headers and implementations live together under src/.
 
 SPDX-License-Identifier: Apache-2.0
 
-The original code and documentation in this repository are licensed under the
-[Apache License 2.0](LICENSE). Third-party code, libraries, fonts, tools, and model
-weights retain their respective licenses.
+This module is part of the iiSDK tree and is licensed under the
+[Apache License, Version 2.0](LICENSE) (SPDX `Apache-2.0`).
+The copyright notice is `Copyright (c) 2026 iisacc`. Attribution for this
+distribution is in [NOTICE](NOTICE). The Korean statement of the same policy
+is [docs/License.md](docs/License.md).
+
+Third-party and vendored code, libraries, fonts, tools, and model weights
+keep their original licenses.
 
 <!-- workspace-docs:readme:start -->
 ## Documentation entry points
@@ -150,3 +155,10 @@ weights retain their respective licenses.
 - Human documentation: [documentation index](docs/README.md).
 - Structured agent documentation: [agent index](docs/agent-index.json).
 <!-- workspace-docs:readme:end -->
+
+---
+수정: Codex (GPT-6) · 2026-12-09 23:24 KST · 라이선스 범위와 문서 연결 정리
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T23:24:00+09:00 | 라이선스 범위와 문서 연결 정리.
