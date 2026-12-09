@@ -38,3 +38,8 @@ require_text("${SOURCE}/CMakeLists.txt" "install(FILES README.md LICENSE NOTICE"
 require_text("${SOURCE}/cmake/iiCSMIDIConfig.cmake.in" "set(iiCSMIDI_SPDX_LICENSE \"Apache-2.0\")" "Package template must export the SPDX variable")
 require_text("${PACKAGE_CONFIG}" "set(iiCSMIDI_SPDX_LICENSE \"Apache-2.0\")" "Generated package config must export the SPDX variable")
 require_text("${SOURCE}/example/CoreAsync/cmake/iiCSMIDIAsyncConfig.cmake.in" "set(iiCSMIDIAsync_SPDX_LICENSE \"Apache-2.0\")" "Async package template must export the SPDX variable")
+
+# A module notice cannot impose a license on separately distributed products.
+foreach(_file README.md AGENT.md NOTICE docs/License.md)
+    reject_text("${SOURCE}/${_file}" "AGPL-3.0-or-later" "Module documentation must not assign a blanket product license")
+endforeach()

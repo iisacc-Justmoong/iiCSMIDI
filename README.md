@@ -131,8 +131,8 @@ SMF validation/storage assertions, enumerate truncated inputs, check draft and
 external conflict preservation, and exercise actual Native presentation. See
 [fixture provenance](tests/fixtures/README.md). Attribution is not ownership proof.
 
-Original code and documents are Apache-2.0. See LICENSE. No Qt implementation
-or code is copied. Public headers and implementations live together under src/.
+Original code/documents are licensed under Apache 2.0. See LICENSE. No Qt implementation or
+code is copied. Public headers and implementations live together under src/.
 
 ## License
 
@@ -143,9 +143,6 @@ This module is part of the iiSDK tree and is licensed under the
 The copyright notice is `Copyright (c) 2026 iisacc`. Attribution for this
 distribution is in [NOTICE](NOTICE). The Korean statement of the same policy
 is [docs/License.md](docs/License.md).
-
-iisacc products under Product are licensed under the GNU Affero General
-Public License (AGPL-3.0-or-later).
 
 Third-party and vendored code, libraries, fonts, tools, and model weights
 keep their original licenses.
@@ -158,3 +155,10 @@ keep their original licenses.
 - Human documentation: [documentation index](docs/README.md).
 - Structured agent documentation: [agent index](docs/agent-index.json).
 <!-- workspace-docs:readme:end -->
+
+---
+수정: Codex (GPT-6) · 2026-12-09 23:24 KST · 라이선스 범위와 문서 연결 정리
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T23:24:00+09:00 | 라이선스 범위와 문서 연결 정리.
